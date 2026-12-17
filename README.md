@@ -1,6 +1,8 @@
 # Student Task Manager
 
-Feature: Add tasks to the list.
+Features:
+1. Add tasks to the list.
+2. View and manage student tasks.
 
 A simple command-line Python application for maintaining a personal task list.
 
